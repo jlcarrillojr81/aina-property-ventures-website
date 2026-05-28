@@ -1,1 +1,1 @@
-console.log("Aina Property Ventures website loaded.");
+console.log("Aina Property Ventures website loaded successfully.");
