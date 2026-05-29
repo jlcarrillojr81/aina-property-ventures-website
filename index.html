@@ -11,213 +11,347 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 
-<body class="bg-slate-50 text-slate-900">
+<body class="bg-stone-50 text-slate-900">
 
-  <!-- Public Header -->
-  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-slate-200">
+  <!-- Header -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-stone-200">
     <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
-      <a href="index.html" class="text-xl font-bold tracking-tight">
-        Aina Property Ventures
+      <a href="index.html" class="flex items-center gap-3">
+        <div class="h-11 w-11 rounded-2xl bg-gradient-to-br from-teal-700 to-cyan-600 text-white flex items-center justify-center font-bold shadow-sm">
+          APV
+        </div>
+
+        <div>
+          <p class="font-bold leading-tight">Aina Property Ventures</p>
+          <p class="text-xs text-slate-500">Honolulu, Hawaii</p>
+        </div>
       </a>
 
       <nav class="hidden md:flex items-center gap-8 text-sm font-medium">
         <a href="#property" class="hover:text-teal-700">Property</a>
         <a href="#about" class="hover:text-teal-700">About</a>
+        <a href="#availability" class="hover:text-teal-700">Availability</a>
         <a href="#contact" class="hover:text-teal-700">Contact</a>
       </nav>
 
       <div class="flex items-center gap-3">
-        <a href="tenant.html" class="bg-teal-700 text-white px-4 py-2 rounded-xl text-sm font-semibold hover:bg-teal-800">
-          Tenant Login
+        <a href="support.html" class="hidden sm:inline-block text-sm font-semibold text-slate-700 hover:text-teal-700">
+          Tenant Support
         </a>
 
-        <a href="admin.html" class="hidden sm:inline-block text-sm font-semibold text-slate-600 hover:text-slate-900">
-          Admin
+        <a
+          href="https://www.avail.co/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="bg-teal-700 text-white px-4 py-2 rounded-xl text-sm font-semibold hover:bg-teal-800 shadow-sm"
+        >
+          Open Avail
         </a>
       </div>
     </div>
   </header>
 
   <!-- Hero -->
-  <section class="bg-gradient-to-br from-cyan-100 via-teal-50 to-white">
-    <div class="max-w-7xl mx-auto px-6 py-24 grid lg:grid-cols-2 gap-12 items-center">
+  <section class="relative overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-br from-cyan-100 via-teal-50 to-stone-50"></div>
+    <div class="absolute -top-40 -right-40 h-96 w-96 rounded-full bg-teal-200/40 blur-3xl"></div>
+    <div class="absolute -bottom-40 -left-40 h-96 w-96 rounded-full bg-cyan-200/40 blur-3xl"></div>
+
+    <div class="relative max-w-7xl mx-auto px-6 py-24 lg:py-28 grid lg:grid-cols-2 gap-14 items-center">
 
       <div>
-        <p class="text-teal-700 font-semibold mb-4">
-          Honolulu, Hawaii Rental Property
+        <p class="inline-flex items-center rounded-full bg-white/80 border border-teal-100 px-4 py-2 text-sm font-semibold text-teal-800 mb-6 shadow-sm">
+          Long-term rental property support in Honolulu
         </p>
 
-        <h1 class="text-4xl md:text-6xl font-bold leading-tight mb-6">
-          Welcome to Aina Property Ventures.
+        <h1 class="text-4xl md:text-6xl font-bold leading-tight tracking-tight mb-6">
+          Professional rental support with a local sense of aloha.
         </h1>
 
         <p class="text-lg text-slate-700 mb-8 max-w-2xl">
-          Aina Property Ventures LLC provides clean, reliable, long-term rental housing
-          with a focus on professional communication, property care, and a positive tenant experience.
+          Aina Property Ventures LLC provides organized, respectful, and reliable rental property support for long-term housing in Honolulu, Hawaii.
         </p>
 
         <div class="flex flex-col sm:flex-row gap-4">
           <a href="#property" class="bg-teal-700 text-white px-6 py-3 rounded-xl font-semibold text-center shadow hover:bg-teal-800">
-            View Property Information
+            View Property Info
           </a>
 
-          <a href="tenant.html" class="bg-white text-slate-900 px-6 py-3 rounded-xl font-semibold text-center border border-slate-300 hover:border-teal-700">
-            Tenant Login
+          <a href="support.html" class="bg-white text-slate-900 px-6 py-3 rounded-xl font-semibold text-center border border-stone-300 hover:border-teal-700">
+            Tenant Support
           </a>
         </div>
       </div>
 
-      <div class="bg-white rounded-3xl shadow-xl p-6 border border-slate-200">
-        <div class="rounded-2xl bg-slate-900 text-white p-6 mb-5">
-          <p class="text-sm text-teal-300 font-semibold mb-2">Current Property Status</p>
-          <h2 class="text-2xl font-bold mb-2">Currently Occupied</h2>
-          <p class="text-slate-300 text-sm">
-            Rental availability will be posted here when openings become available.
-          </p>
+      <!-- Property Image Mockup -->
+      <div class="relative">
+        <div class="rounded-[2rem] bg-white p-3 shadow-2xl border border-stone-200">
+          <div class="h-[420px] rounded-[1.5rem] bg-gradient-to-br from-teal-800 via-cyan-700 to-sky-400 relative overflow-hidden">
+            <div class="absolute inset-0 opacity-30 bg-[radial-gradient(circle_at_20%_20%,white,transparent_25%),radial-gradient(circle_at_80%_30%,white,transparent_20%)]"></div>
+
+            <div class="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-slate-950/80 to-transparent text-white">
+              <p class="text-sm text-teal-200 font-semibold">Property Photo Placeholder</p>
+              <h2 class="text-2xl font-bold">Honolulu Rental Property</h2>
+              <p class="text-sm text-slate-200">
+                Replace this section later with a real property photo.
+              </p>
+            </div>
+          </div>
         </div>
 
-        <div class="grid sm:grid-cols-2 gap-4">
-          <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-            <p class="text-sm text-slate-500">Location</p>
-            <h3 class="font-bold">Honolulu, Hawaii</h3>
-          </div>
-
-          <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-            <p class="text-sm text-slate-500">Rental Type</p>
-            <h3 class="font-bold">Long-Term Housing</h3>
-          </div>
-
-          <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-            <p class="text-sm text-slate-500">Tenant Access</p>
-            <h3 class="font-bold">Online Portal</h3>
-          </div>
-
-          <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-            <p class="text-sm text-slate-500">Management</p>
-            <h3 class="font-bold">Avail Supported</h3>
-          </div>
+        <div class="absolute -bottom-6 -left-6 bg-white rounded-2xl shadow-xl border border-stone-200 p-5 max-w-xs hidden md:block">
+          <p class="text-sm text-slate-500">Current Status</p>
+          <p class="text-xl font-bold text-slate-900">Occupied</p>
+          <p class="text-sm text-slate-600 mt-1">
+            Availability updates will be posted when openings become available.
+          </p>
         </div>
       </div>
 
     </div>
   </section>
 
-  <!-- Property Information -->
+  <!-- Property Overview -->
   <section id="property" class="max-w-7xl mx-auto px-6 py-20">
-    <div class="max-w-3xl mb-10">
-      <p class="text-teal-700 font-semibold mb-3">Property Information</p>
+    <div class="grid lg:grid-cols-3 gap-10 items-start">
+      <div class="lg:col-span-1">
+        <p class="text-teal-700 font-semibold mb-3">Property Overview</p>
+        <h2 class="text-3xl md:text-4xl font-bold tracking-tight mb-5">
+          Clean, stable, long-term housing.
+        </h2>
+        <p class="text-slate-700">
+          The property is managed with clear expectations, consistent communication, and respect for the people who call it home.
+        </p>
+      </div>
 
-      <h2 class="text-3xl md:text-4xl font-bold mb-6">
-        A simple, well-managed rental experience.
-      </h2>
+      <div class="lg:col-span-2 grid md:grid-cols-3 gap-5">
+        <div class="bg-white rounded-3xl p-6 border border-stone-200 shadow-sm">
+          <div class="h-12 w-12 rounded-2xl bg-teal-100 text-teal-800 flex items-center justify-center font-bold mb-5">
+            01
+          </div>
+          <h3 class="text-xl font-bold mb-3">Long-Term Focus</h3>
+          <p class="text-slate-600">
+            Built around stable rental housing and respectful tenant relationships.
+          </p>
+        </div>
 
-      <p class="text-slate-700 text-lg">
-        This property is managed with a focus on clear expectations, respectful communication,
-        and timely support for current tenants. Public rental availability will be posted when
-        units become available.
-      </p>
+        <div class="bg-white rounded-3xl p-6 border border-stone-200 shadow-sm">
+          <div class="h-12 w-12 rounded-2xl bg-cyan-100 text-cyan-800 flex items-center justify-center font-bold mb-5">
+            02
+          </div>
+          <h3 class="text-xl font-bold mb-3">Organized Support</h3>
+          <p class="text-slate-600">
+            Tenants have access to property guidance, house rules, and support information.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-3xl p-6 border border-stone-200 shadow-sm">
+          <div class="h-12 w-12 rounded-2xl bg-amber-100 text-amber-800 flex items-center justify-center font-bold mb-5">
+            03
+          </div>
+          <h3 class="text-xl font-bold mb-3">Avail Managed</h3>
+          <p class="text-slate-600">
+            Official rental account actions are handled through Avail.
+          </p>
+        </div>
+      </div>
     </div>
+  </section>
 
-    <div class="grid md:grid-cols-3 gap-6">
-      <div class="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm">
-        <h3 class="text-xl font-bold mb-3">Long-Term Rentals</h3>
-        <p class="text-slate-600">
-          The property is focused on stable, long-term rental housing rather than short-term stays.
+  <!-- Photo Grid -->
+  <section class="bg-white border-y border-stone-200">
+    <div class="max-w-7xl mx-auto px-6 py-20">
+      <div class="max-w-3xl mb-10">
+        <p class="text-teal-700 font-semibold mb-3">Property Photos</p>
+        <h2 class="text-3xl md:text-4xl font-bold tracking-tight mb-5">
+          A simple look at the property.
+        </h2>
+        <p class="text-slate-700">
+          These are placeholder image areas. Later, we will replace them with real property photos so the site feels authentic and complete.
         </p>
       </div>
 
-      <div class="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm">
-        <h3 class="text-xl font-bold mb-3">Tenant Communication</h3>
-        <p class="text-slate-600">
-          Current tenants have access to a private portal for property information, house rules,
-          and support guidance.
-        </p>
-      </div>
+      <div class="grid md:grid-cols-4 gap-5">
+        <div class="md:col-span-2 md:row-span-2 h-80 md:h-full rounded-3xl bg-gradient-to-br from-teal-700 to-cyan-500 shadow-sm relative overflow-hidden">
+          <div class="absolute bottom-0 left-0 right-0 p-5 bg-gradient-to-t from-slate-950/70 to-transparent text-white">
+            <h3 class="font-bold text-xl">Exterior</h3>
+            <p class="text-sm text-slate-200">Main property photo</p>
+          </div>
+        </div>
 
-      <div class="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm">
-        <h3 class="text-xl font-bold mb-3">Official Account Management</h3>
-        <p class="text-slate-600">
-          Aina Property Ventures uses Avail for official rental account items such as rent,
-          lease records, and account management.
-        </p>
+        <div class="h-48 rounded-3xl bg-gradient-to-br from-stone-200 to-stone-100 shadow-sm relative overflow-hidden">
+          <div class="absolute bottom-0 left-0 right-0 p-5 bg-gradient-to-t from-slate-950/60 to-transparent text-white">
+            <h3 class="font-bold">Common Area</h3>
+          </div>
+        </div>
+
+        <div class="h-48 rounded-3xl bg-gradient-to-br from-cyan-200 to-teal-100 shadow-sm relative overflow-hidden">
+          <div class="absolute bottom-0 left-0 right-0 p-5 bg-gradient-to-t from-slate-950/60 to-transparent text-white">
+            <h3 class="font-bold">Outdoor Space</h3>
+          </div>
+        </div>
+
+        <div class="h-48 rounded-3xl bg-gradient-to-br from-amber-100 to-stone-200 shadow-sm relative overflow-hidden">
+          <div class="absolute bottom-0 left-0 right-0 p-5 bg-gradient-to-t from-slate-950/60 to-transparent text-white">
+            <h3 class="font-bold">Room Example</h3>
+          </div>
+        </div>
+
+        <div class="h-48 rounded-3xl bg-gradient-to-br from-sky-200 to-cyan-100 shadow-sm relative overflow-hidden">
+          <div class="absolute bottom-0 left-0 right-0 p-5 bg-gradient-to-t from-slate-950/60 to-transparent text-white">
+            <h3 class="font-bold">Neighborhood</h3>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- About -->
-  <section id="about" class="bg-white border-y border-slate-200">
-    <div class="max-w-7xl mx-auto px-6 py-20">
-      <div class="max-w-3xl">
-        <p class="text-teal-700 font-semibold mb-3">About</p>
-
-        <h2 class="text-3xl md:text-4xl font-bold mb-6">
-          Built around trust, care, and aloha.
+  <section id="about" class="max-w-7xl mx-auto px-6 py-20">
+    <div class="grid lg:grid-cols-2 gap-12 items-center">
+      <div>
+        <p class="text-teal-700 font-semibold mb-3">About Aina Property Ventures</p>
+        <h2 class="text-3xl md:text-4xl font-bold tracking-tight mb-6">
+          Local property care with a professional standard.
         </h2>
-
-        <p class="text-slate-700 text-lg">
-          Aina Property Ventures LLC is focused on providing a professional and organized rental
-          experience for current and future tenants. The goal is to keep important rental information
-          easy to access and make communication simple.
+        <p class="text-slate-700 text-lg mb-5">
+          Aina Property Ventures LLC was created to support long-term rental housing with a clear, organized, and tenant-focused approach.
         </p>
+        <p class="text-slate-700">
+          The goal is simple: provide tenants with reliable information, clear expectations, and easy access to the right support channels.
+        </p>
+      </div>
+
+      <div class="bg-slate-900 text-white rounded-3xl p-8 shadow-xl">
+        <p class="text-teal-300 font-semibold mb-3">Our Approach</p>
+        <h3 class="text-2xl font-bold mb-6">
+          Professional, responsive, and respectful.
+        </h3>
+
+        <div class="space-y-4">
+          <div class="bg-white/10 rounded-2xl p-4 border border-white/10">
+            <h4 class="font-bold">Clear Information</h4>
+            <p class="text-slate-300 text-sm">Tenants know where to go and what to do.</p>
+          </div>
+
+          <div class="bg-white/10 rounded-2xl p-4 border border-white/10">
+            <h4 class="font-bold">Local Support</h4>
+            <p class="text-slate-300 text-sm">Property guidance designed around everyday tenant needs.</p>
+          </div>
+
+          <div class="bg-white/10 rounded-2xl p-4 border border-white/10">
+            <h4 class="font-bold">Official Records in Avail</h4>
+            <p class="text-slate-300 text-sm">Rent, lease, and account actions remain in the official platform.</p>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- Tenant Access -->
+  <!-- Availability -->
+  <section id="availability" class="bg-stone-100 border-y border-stone-200">
+    <div class="max-w-7xl mx-auto px-6 py-20">
+      <div class="bg-white rounded-3xl border border-stone-200 shadow-sm p-8 md:p-12 grid lg:grid-cols-2 gap-10 items-center">
+        <div>
+          <p class="text-teal-700 font-semibold mb-3">Current Availability</p>
+          <h2 class="text-3xl md:text-4xl font-bold tracking-tight mb-5">
+            The property is currently occupied.
+          </h2>
+          <p class="text-slate-700">
+            Future availability and property updates will be posted on this site when openings become available.
+          </p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div class="rounded-2xl bg-teal-50 border border-teal-100 p-5">
+            <p class="text-sm text-teal-700 font-semibold">Status</p>
+            <p class="text-2xl font-bold">Occupied</p>
+          </div>
+
+          <div class="rounded-2xl bg-cyan-50 border border-cyan-100 p-5">
+            <p class="text-sm text-cyan-700 font-semibold">Location</p>
+            <p class="text-2xl font-bold">Honolulu</p>
+          </div>
+
+          <div class="rounded-2xl bg-amber-50 border border-amber-100 p-5 sm:col-span-2">
+            <p class="text-sm text-amber-700 font-semibold">Tenant Account Actions</p>
+            <p class="text-lg font-bold">Handled through Avail</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tenant Support CTA -->
   <section class="max-w-7xl mx-auto px-6 py-20">
-    <div class="bg-slate-900 text-white rounded-3xl p-8 md:p-12 grid md:grid-cols-2 gap-10 items-center">
+    <div class="rounded-[2rem] bg-gradient-to-br from-slate-950 to-slate-800 text-white p-8 md:p-12 grid lg:grid-cols-2 gap-10 items-center shadow-xl">
       <div>
         <p class="text-teal-300 font-semibold mb-3">Current Tenants</p>
-
-        <h2 class="text-3xl md:text-4xl font-bold mb-5">
-          Access your tenant portal.
+        <h2 class="text-3xl md:text-4xl font-bold tracking-tight mb-5">
+          Need support information?
         </h2>
-
         <p class="text-slate-300">
-          Current tenants can log in to view property-specific information, house rules,
-          emergency contact details, and guidance for accessing official rental account services.
+          Visit the Tenant Support page for house rules, emergency contact information,
+          general property guidance, and instructions for using Avail.
         </p>
       </div>
 
-      <div class="bg-white text-slate-900 p-6 rounded-2xl shadow-xl">
-        <h3 class="text-xl font-bold mb-3">Tenant Portal</h3>
+      <div class="bg-white text-slate-900 rounded-3xl p-6 shadow-lg">
+        <h3 class="text-xl font-bold mb-3">Tenant Support Center</h3>
         <p class="text-slate-600 mb-5">
-          Use the tenant portal for property information and quick access to Avail.
+          Find quick reference information without needing a username or password.
         </p>
 
-        <a href="tenant.html" class="block bg-teal-700 text-white px-6 py-3 rounded-xl font-semibold text-center hover:bg-teal-800">
-          Tenant Login
-        </a>
+        <div class="flex flex-col sm:flex-row gap-3">
+          <a href="support.html" class="bg-teal-700 text-white px-5 py-3 rounded-xl font-semibold text-center hover:bg-teal-800">
+            View Tenant Support
+          </a>
+
+          <a
+            href="https://www.avail.co/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="bg-white border border-stone-300 text-slate-900 px-5 py-3 rounded-xl font-semibold text-center hover:border-teal-700"
+          >
+            Open Avail
+          </a>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- Contact -->
   <section id="contact" class="bg-slate-950 text-white">
-    <div class="max-w-7xl mx-auto px-6 py-20 grid md:grid-cols-2 gap-12">
+    <div class="max-w-7xl mx-auto px-6 py-20 grid lg:grid-cols-2 gap-12">
       <div>
         <p class="text-teal-300 font-semibold mb-3">Contact</p>
-
-        <h2 class="text-3xl md:text-4xl font-bold mb-6">
+        <h2 class="text-3xl md:text-4xl font-bold tracking-tight mb-6">
           Questions about the property?
         </h2>
-
         <p class="text-slate-300">
-          For current tenants, please use the tenant portal for property-specific information.
-          For general questions, contact Aina Property Ventures directly.
+          General contact information will be listed here. Current tenants should use Avail
+          for official account actions and the Tenant Support page for property guidance.
         </p>
       </div>
 
-      <div class="bg-white text-slate-900 p-6 rounded-2xl shadow-xl">
-        <h3 class="text-xl font-bold mb-3">General Contact</h3>
-        <p class="text-slate-600 mb-5">
-          Contact information will be added here once finalized.
-        </p>
+      <div class="bg-white text-slate-900 rounded-3xl p-6 shadow-xl">
+        <h3 class="text-xl font-bold mb-4">Aina Property Ventures LLC</h3>
 
-        <div class="space-y-3 text-slate-700">
-          <p><span class="font-semibold">Location:</span> Honolulu, Hawaii</p>
-          <p><span class="font-semibold">Email:</span> Coming soon</p>
-          <p><span class="font-semibold">Phone:</span> Coming soon</p>
+        <div class="space-y-4 text-slate-700">
+          <div class="flex justify-between gap-4 border-b border-stone-200 pb-3">
+            <span class="font-semibold">Location</span>
+            <span>Honolulu, Hawaii</span>
+          </div>
+
+          <div class="flex justify-between gap-4 border-b border-stone-200 pb-3">
+            <span class="font-semibold">Email</span>
+            <span>Coming soon</span>
+          </div>
+
+          <div class="flex justify-between gap-4">
+            <span class="font-semibold">Phone</span>
+            <span>Coming soon</span>
+          </div>
         </div>
       </div>
     </div>

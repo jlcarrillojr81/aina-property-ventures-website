@@ -6,6 +6,11 @@ body {
   margin: 0;
 }
 
+a,
+button {
+  transition: all 0.2s ease;
+}
+
 input,
 textarea,
 select,
