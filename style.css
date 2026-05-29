@@ -5,3 +5,10 @@ html {
 body {
   margin: 0;
 }
+
+input,
+textarea,
+select,
+button {
+  font: inherit;
+}

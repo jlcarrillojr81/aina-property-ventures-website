@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Tenant Portal | Aina Property Ventures</title>
+
+  <link rel="icon" href="data:," />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="bg-slate-100 text-slate-900">
+
+  <!-- Tenant Top Bar -->
+  <header class="sticky top-0 z-50 bg-white border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+      <div>
+        <a href="index.html" class="text-xl font-bold">
+          Aina Property Ventures
+        </a>
+        <p class="text-sm text-slate-500">
+          Tenant Portal
+        </p>
+      </div>
+
+      <div class="flex flex-col sm:flex-row sm:items-center gap-3">
+        <div class="bg-slate-100 border border-slate-200 rounded-xl px-4 py-2">
+          <p class="text-xs text-slate-500">Logged in as</p>
+          <p class="text-sm font-semibold">Sample Tenant</p>
+        </div>
+
+        <button
+          class="open-modal bg-white border border-slate-300 px-4 py-2 rounded-xl text-sm font-semibold hover:border-teal-700"
+          data-modal="profileModal"
+          type="button"
+        >
+          Edit Profile
+        </button>
+
+        <a href="index.html" class="text-sm font-semibold text-slate-600 hover:text-slate-900">
+          Logout
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Dashboard -->
+  <main class="max-w-7xl mx-auto px-6 py-8">
+
+    <!-- Welcome Banner -->
+    <section class="bg-gradient-to-r from-teal-700 to-cyan-700 text-white rounded-3xl p-8 shadow-lg mb-8">
+      <p class="text-teal-100 font-semibold mb-2">Welcome back</p>
+      <h1 class="text-3xl md:text-5xl font-bold mb-4">
+        Sample Tenant
+      </h1>
+      <p class="text-teal-50 max-w-3xl">
+        View your rental information, house rules, emergency contact details, and official Avail account access from one place.
+      </p>
+    </section>
+
+    <!-- Dashboard Cards -->
+    <section class="grid lg:grid-cols-3 gap-6 mb-8">
+
+      <!-- Unit Card -->
+      <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm">
+        <p class="text-sm text-slate-500 mb-2">My Unit</p>
+        <h2 class="text-2xl font-bold mb-2">Unit 1</h2>
+        <p class="text-slate-600 mb-4">
+          Honolulu, Hawaii
+        </p>
+
+        <div class="bg-slate-50 rounded-2xl p-4 border border-slate-200">
+          <p class="text-xs uppercase tracking-wide text-slate-500">Unit Status</p>
+          <p class="font-semibold text-teal-700">Active Tenant</p>
+        </div>
+      </div>
+
+      <!-- Lease Period Card -->
+      <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm">
+        <p class="text-sm text-slate-500 mb-2">Lease Period</p>
+        <h2 class="text-2xl font-bold mb-2">Jan 1, 2026</h2>
+        <p class="text-slate-600 mb-4">
+          through Dec 31, 2026
+        </p>
+
+        <button
+          class="open-modal w-full bg-teal-700 text-white px-5 py-3 rounded-xl font-semibold hover:bg-teal-800"
+          data-modal="leaseModal"
+          type="button"
+        >
+          View Lease Information
+        </button>
+      </div>
+
+      <!-- Emergency Card -->
+      <div class="bg-red-50 rounded-3xl p-6 border border-red-200 shadow-sm">
+        <p class="text-sm text-red-600 mb-2">Emergency Contact</p>
+        <h2 class="text-2xl font-bold text-red-900 mb-2">808-XXX-XXXX</h2>
+        <p class="text-red-700 mb-4">
+          For urgent property emergencies only.
+        </p>
+
+        <a href="tel:8080000000" class="block text-center bg-red-700 text-white px-5 py-3 rounded-xl font-semibold hover:bg-red-800">
+          Call Emergency Number
+        </a>
+      </div>
+
+    </section>
+
+    <!-- Main Action Area -->
+    <section class="grid lg:grid-cols-2 gap-6 mb-8">
+
+      <!-- Avail Card -->
+      <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm">
+        <div class="flex items-start justify-between gap-4 mb-4">
+          <div>
+            <p class="text-sm text-slate-500 mb-2">Official Rental Account</p>
+            <h2 class="text-2xl font-bold">Manage your account in Avail</h2>
+          </div>
+
+          <span class="bg-teal-100 text-teal-800 text-xs font-bold px-3 py-1 rounded-full">
+            Official
+          </span>
+        </div>
+
+        <p class="text-slate-600 mb-5">
+          Aina Property Ventures uses Avail as the official rental management platform.
+          Use Avail for rent payments, official lease records, payment history, and
+          account-related rental actions.
+        </p>
+
+        <a
+          href="https://www.avail.co/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-block bg-slate-900 text-white px-5 py-3 rounded-xl font-semibold hover:bg-slate-800"
+        >
+          Open Avail Account
+        </a>
+      </div>
+
+      <!-- House Rules -->
+      <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm">
+        <div class="flex items-start justify-between gap-4 mb-4">
+          <div>
+            <p class="text-sm text-slate-500 mb-2">House Rules</p>
+            <h2 class="text-2xl font-bold">Rental Guidelines</h2>
+          </div>
+
+          <span class="bg-cyan-100 text-cyan-800 text-xs font-bold px-3 py-1 rounded-full">
+            Required
+          </span>
+        </div>
+
+        <p class="text-slate-600 mb-5">
+          Review expectations for shared spaces, quiet hours, parking, guests,
+          maintenance, and general property care.
+        </p>
+
+        <button
+          class="open-modal inline-block bg-teal-700 text-white px-5 py-3 rounded-xl font-semibold hover:bg-teal-800"
+          data-modal="rulesModal"
+          type="button"
+        >
+          View House Rules
+        </button>
+      </div>
+
+    </section>
+
+    <!-- Support Guidance -->
+    <section class="grid lg:grid-cols-2 gap-6 mb-8">
+
+      <!-- Trouble Request Guidance -->
+      <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm">
+        <p class="text-sm text-slate-500 mb-2">Property Support</p>
+        <h2 class="text-2xl font-bold mb-4">Need to report an issue?</h2>
+
+        <p class="text-slate-600 mb-5">
+          For official maintenance tracking, please submit maintenance requests through Avail.
+          For general non-urgent questions or property concerns, you can use the quick contact request below.
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-3">
+          <a
+            href="https://www.avail.co/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="bg-slate-900 text-white px-5 py-3 rounded-xl font-semibold text-center hover:bg-slate-800"
+          >
+            Submit in Avail
+          </a>
+
+          <button
+            class="open-modal bg-white border border-slate-300 px-5 py-3 rounded-xl font-semibold hover:border-teal-700"
+            data-modal="requestModal"
+            type="button"
+          >
+            Quick Contact Request
+          </button>
+        </div>
+      </div>
+
+      <!-- Helpful Info -->
+      <div class="bg-slate-900 text-white rounded-3xl p-6 shadow-sm">
+        <p class="text-sm text-teal-300 mb-2">Important Reminder</p>
+        <h2 class="text-2xl font-bold mb-4">Use the right system</h2>
+
+        <ul class="space-y-3 text-slate-300">
+          <li>• Use Avail for rent payments and official account records.</li>
+          <li>• Use this portal for house rules, emergency info, and local property guidance.</li>
+          <li>• For emergencies, call the emergency number instead of submitting a form.</li>
+        </ul>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- Profile Modal -->
+  <div id="profileModal" class="modal fixed inset-0 z-[100] hidden items-center justify-center bg-slate-950/70 p-4">
+    <div class="modal-panel bg-white rounded-3xl shadow-2xl max-w-2xl w-full p-6 relative">
+      <button class="close-modal absolute top-4 right-4 text-slate-500 hover:text-slate-900" type="button">
+        ✕
+      </button>
+
+      <p class="text-teal-700 font-semibold mb-2">Profile Update</p>
+      <h2 class="text-2xl font-bold mb-4">Edit Contact Information</h2>
+
+      <p class="text-slate-600 mb-6">
+        Your original account information is kept on file. Any changes submitted here will be saved as alternate contact information for review.
+      </p>
+
+      <form class="space-y-4">
+        <div class="grid md:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-sm font-semibold mb-2">Original Email</label>
+            <input class="w-full border border-slate-300 rounded-xl px-4 py-3 bg-slate-100" type="email" value="tenant@example.com" readonly />
+          </div>
+
+          <div>
+            <label class="block text-sm font-semibold mb-2">Alternate Email</label>
+            <input class="w-full border border-slate-300 rounded-xl px-4 py-3" type="email" placeholder="Enter alternate email" />
+          </div>
+
+          <div>
+            <label class="block text-sm font-semibold mb-2">Original Phone</label>
+            <input class="w-full border border-slate-300 rounded-xl px-4 py-3 bg-slate-100" type="tel" value="808-000-0000" readonly />
+          </div>
+
+          <div>
+            <label class="block text-sm font-semibold mb-2">Alternate Phone</label>
+            <input class="w-full border border-slate-300 rounded-xl px-4 py-3" type="tel" placeholder="Enter alternate phone" />
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-sm font-semibold mb-2">Emergency Contact</label>
+          <input class="w-full border border-slate-300 rounded-xl px-4 py-3" type="text" placeholder="Name and phone number" />
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-3 pt-3">
+          <button class="bg-teal-700 text-white px-6 py-3 rounded-xl font-semibold hover:bg-teal-800" type="submit">
+            Save Changes
+          </button>
+
+          <button class="close-modal bg-white border border-slate-300 px-6 py-3 rounded-xl font-semibold hover:border-slate-500" type="button">
+            Cancel
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Lease Modal -->
+  <div id="leaseModal" class="modal fixed inset-0 z-[100] hidden items-center justify-center bg-slate-950/70 p-4">
+    <div class="modal-panel bg-white rounded-3xl shadow-2xl max-w-xl w-full p-6 relative">
+      <button class="close-modal absolute top-4 right-4 text-slate-500 hover:text-slate-900" type="button">
+        ✕
+      </button>
+
+      <p class="text-teal-700 font-semibold mb-2">Lease Information</p>
+      <h2 class="text-2xl font-bold mb-4">Current Lease Period</h2>
+
+      <div class="grid sm:grid-cols-2 gap-4 mb-6">
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4">
+          <p class="text-sm text-slate-500">Start Date</p>
+          <p class="text-xl font-bold">Jan 1, 2026</p>
+        </div>
+
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4">
+          <p class="text-sm text-slate-500">End Date</p>
+          <p class="text-xl font-bold">Dec 31, 2026</p>
+        </div>
+      </div>
+
+      <p class="text-slate-600 mb-5">
+        For official lease records and account documents, please access your Avail account.
+      </p>
+
+      <a
+        href="https://www.avail.co/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="inline-block bg-slate-900 text-white px-5 py-3 rounded-xl font-semibold hover:bg-slate-800"
+      >
+        Open Avail Account
+      </a>
+    </div>
+  </div>
+
+  <!-- House Rules Modal -->
+  <div id="rulesModal" class="modal fixed inset-0 z-[100] hidden items-center justify-center bg-slate-950/70 p-4">
+    <div class="modal-panel bg-white rounded-3xl shadow-2xl max-w-2xl w-full p-6 relative max-h-[90vh] overflow-y-auto">
+      <button class="close-modal absolute top-4 right-4 text-slate-500 hover:text-slate-900" type="button">
+        ✕
+      </button>
+
+      <p class="text-teal-700 font-semibold mb-2">House Rules</p>
+      <h2 class="text-2xl font-bold mb-4">Rental Guidelines</h2>
+
+      <div class="space-y-4 text-slate-700">
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4">
+          <h3 class="font-bold mb-1">Quiet Hours</h3>
+          <p>Please keep noise to a respectful level during evening and early morning hours.</p>
+        </div>
+
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4">
+          <h3 class="font-bold mb-1">Shared Spaces</h3>
+          <p>Keep shared spaces clean and return common areas to their original condition after use.</p>
+        </div>
+
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4">
+          <h3 class="font-bold mb-1">Guests</h3>
+          <p>Guests should be respectful of the property, other tenants, and any lease-related requirements.</p>
+        </div>
+
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4">
+          <h3 class="font-bold mb-1">Maintenance</h3>
+          <p>Report issues early so they can be addressed before becoming larger problems.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quick Contact Request Modal -->
+  <div id="requestModal" class="modal fixed inset-0 z-[100] hidden items-center justify-center bg-slate-950/70 p-4">
+    <div class="modal-panel bg-white rounded-3xl shadow-2xl max-w-2xl w-full p-6 relative">
+      <button class="close-modal absolute top-4 right-4 text-slate-500 hover:text-slate-900" type="button">
+        ✕
+      </button>
+
+      <p class="text-teal-700 font-semibold mb-2">Quick Contact Request</p>
+      <h2 class="text-2xl font-bold mb-4">General Property Concern</h2>
+
+      <p class="text-slate-600 mb-6">
+        Use this form for general non-urgent property questions. For official maintenance tracking, submit the request through Avail.
+      </p>
+
+      <form class="space-y-4">
+        <input
+          class="w-full border border-slate-300 rounded-xl px-4 py-3"
+          type="text"
+          placeholder="Request Title"
+        />
+
+        <select class="w-full border border-slate-300 rounded-xl px-4 py-3">
+          <option>Select Request Type</option>
+          <option>General Question</option>
+          <option>Property Concern</option>
+          <option>House Rules Question</option>
+          <option>Other</option>
+        </select>
+
+        <textarea
+          class="w-full border border-slate-300 rounded-xl px-4 py-3 min-h-32"
+          placeholder="Describe your concern"
+        ></textarea>
+
+        <div class="flex flex-col sm:flex-row gap-3">
+          <button
+            class="bg-teal-700 text-white px-6 py-3 rounded-xl font-semibold hover:bg-teal-800"
+            type="submit"
+          >
+            Submit Request
+          </button>
+
+          <a
+            href="https://www.avail.co/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="bg-slate-900 text-white px-6 py-3 rounded-xl font-semibold text-center hover:bg-slate-800"
+          >
+            Use Avail Instead
+          </a>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
