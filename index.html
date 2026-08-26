@@ -4,48 +4,47 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>Aina Property Ventures LLC</title>
+  <title>Aina Property Ventures LLC | Honolulu Rental Home</title>
+  <meta name="description" content="Aina Property Ventures LLC is an owner-occupied, professionally run rental home in Kalihi Valley, Honolulu — two three-bedroom units, six rooms, shared common areas." />
 
   <link rel="icon" href="data:," />
 
-  <!-- Tailwind CSS for development and design testing -->
-  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-
-  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/output.css" />
   <link rel="stylesheet" href="style.css" />
 </head>
 
-<body class="bg-stone-50 text-slate-900">
+<body class="bg-stone-50 text-ink-900">
 
   <!-- Header -->
-  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-stone-200">
-    <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-stone-200">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
 
       <!-- Logo / Business Name -->
       <a href="index.html" class="flex items-center gap-3">
-        <div class="h-11 w-11 rounded-2xl bg-gradient-to-br from-teal-700 to-cyan-600 text-white flex items-center justify-center font-bold shadow-sm">
+        <div class="h-11 w-11 rounded-xl bg-ink-950 text-white flex items-center justify-center font-bold tracking-tight shadow-sm">
           APV
         </div>
 
         <div>
-          <p class="font-bold leading-tight">Aina Property Ventures</p>
-          <p class="text-xs text-slate-500">Honolulu, Hawaii</p>
+          <p class="font-bold leading-tight tracking-tight">Aina Property Ventures</p>
+          <p class="text-xs text-stone-500">Honolulu, Hawaii</p>
         </div>
       </a>
 
       <!-- Desktop Navigation -->
-      <nav class="hidden md:flex items-center gap-8 text-sm font-medium">
-        <a href="#property" class="hover:text-teal-700">Property</a>
-        <a href="#about" class="hover:text-teal-700">About</a>
-        <a href="#availability" class="hover:text-teal-700">Availability</a>
-        <a href="#contact" class="hover:text-teal-700">Contact</a>
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-ink-800">
+        <a href="#property" class="hover:text-brand-700">Property</a>
+        <a href="#amenities" class="hover:text-brand-700">Amenities</a>
+        <a href="#location" class="hover:text-brand-700">Location</a>
+        <a href="#availability" class="hover:text-brand-700">Availability</a>
+        <a href="#contact" class="hover:text-brand-700">Contact</a>
       </nav>
 
       <!-- Header Actions -->
-      <div class="flex items-center gap-3">
+      <div class="flex items-center gap-2">
         <a
           href="support.html"
-          class="hidden sm:inline-block text-sm font-semibold text-slate-700 hover:text-teal-700"
+          class="hidden sm:inline-block text-sm font-semibold text-ink-800 hover:text-brand-700 px-3 py-2"
         >
           Tenant Support
         </a>
@@ -54,97 +53,107 @@
           href="https://www.avail.co/"
           target="_blank"
           rel="noopener noreferrer"
-          class="bg-teal-700 text-white px-4 py-2 rounded-xl text-sm font-semibold hover:bg-teal-800 shadow-sm"
+          class="bg-ink-950 text-white px-4 py-2 rounded-lg text-sm font-semibold hover:bg-brand-700 shadow-sm"
         >
           Open Avail
         </a>
+
+        <!-- Mobile Menu Button -->
+        <button
+          id="mobile-menu-button"
+          type="button"
+          class="md:hidden inline-flex items-center justify-center h-10 w-10 rounded-lg border border-stone-300 text-ink-800"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <span class="sr-only">Open menu</span>
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path id="menu-icon-open" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            <path id="menu-icon-close" class="hidden" stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
       </div>
 
+    </div>
+
+    <!-- Mobile Navigation Panel -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-stone-200 bg-white">
+      <nav class="max-w-7xl mx-auto px-6 py-4 flex flex-col gap-1 text-sm font-medium text-ink-800">
+        <a href="#property" class="py-2 hover:text-brand-700">Property</a>
+        <a href="#amenities" class="py-2 hover:text-brand-700">Amenities</a>
+        <a href="#location" class="py-2 hover:text-brand-700">Location</a>
+        <a href="#availability" class="py-2 hover:text-brand-700">Availability</a>
+        <a href="#contact" class="py-2 hover:text-brand-700">Contact</a>
+        <a href="support.html" class="py-2 hover:text-brand-700">Tenant Support</a>
+      </nav>
     </div>
   </header>
 
   <!-- Hero Section -->
-  <section class="relative overflow-hidden">
-    <div class="absolute inset-0 bg-gradient-to-br from-cyan-100 via-teal-50 to-stone-50"></div>
-    <div class="absolute -top-40 -right-40 h-96 w-96 rounded-full bg-teal-200/40 blur-3xl"></div>
-    <div class="absolute -bottom-40 -left-40 h-96 w-96 rounded-full bg-cyan-200/40 blur-3xl"></div>
+  <section class="relative overflow-hidden bg-ink-950">
+    <div class="absolute inset-0">
+      <img
+        src="images/StreetView.jpg"
+        alt="Street view of the Aina Property Ventures rental home in Kalihi Valley, Honolulu"
+        class="h-full w-full object-cover opacity-95"
+      />
+      <div class="absolute inset-0 bg-gradient-to-t from-ink-950/45 via-ink-950/25 to-ink-950/5"></div>
+      <div class="absolute inset-0 bg-gradient-to-r from-ink-950/55 via-ink-950/20 to-transparent"></div>
+    </div>
 
-    <div class="relative max-w-7xl mx-auto px-6 py-24 lg:py-28 grid lg:grid-cols-2 gap-14 items-center">
-
-      <!-- Hero Text -->
-      <div>
-        <p class="inline-flex items-center rounded-full bg-white/80 border border-teal-100 px-4 py-2 text-sm font-semibold text-teal-800 mb-6 shadow-sm">
-          Long-term rental property support in Honolulu
+    <div class="relative max-w-7xl mx-auto px-6 pt-24 pb-20 lg:pt-32 lg:pb-28">
+      <div class="max-w-2xl">
+        <p class="inline-flex items-center rounded-full bg-white/10 border border-white/20 px-4 py-2 text-sm font-semibold text-brand-200 mb-6">
+          Owner-Occupied Rental Home &middot; Honolulu, Hawaii
         </p>
 
-        <h1 class="text-4xl md:text-6xl font-bold leading-tight tracking-tight mb-6">
-          Professional rental support with a local sense of aloha.
+        <h1 class="text-4xl md:text-6xl font-bold leading-tight tracking-tight text-white mb-6">
+          A professionally run rental home in the heart of Kalihi Valley.
         </h1>
 
-        <p class="text-lg text-slate-700 mb-8 max-w-2xl">
-          Aina Property Ventures LLC provides organized, respectful, and reliable
-          rental property support for long-term housing in Honolulu, Hawaii.
+        <p class="text-lg text-stone-200 mb-10 max-w-xl">
+          Aina Property Ventures LLC offers clean, well-maintained, long-term room rentals
+          across two three-bedroom units &mdash; managed hands-on by owners who live on the property.
         </p>
 
         <div class="flex flex-col sm:flex-row gap-4">
           <a
             href="#property"
-            class="bg-teal-700 text-white px-6 py-3 rounded-xl font-semibold text-center shadow hover:bg-teal-800"
+            class="bg-white text-ink-950 px-6 py-3 rounded-lg font-semibold text-center shadow hover:bg-brand-100"
           >
-            View Property Info
+            View Property Details
           </a>
 
           <a
             href="support.html"
-            class="bg-white text-slate-900 px-6 py-3 rounded-xl font-semibold text-center border border-stone-300 hover:border-teal-700"
+            class="border border-white/30 text-white px-6 py-3 rounded-lg font-semibold text-center hover:bg-white/10"
           >
             Tenant Support
           </a>
         </div>
       </div>
+    </div>
 
-      <!-- Featured Property Image -->
-      <div class="relative">
-        <div class="rounded-[2rem] bg-white p-3 shadow-2xl border border-stone-200">
-          <div class="h-[420px] rounded-[1.5rem] relative overflow-hidden">
-
-            <!-- Your StreetView image is inserted here -->
-            <img
-              src="images/StreetView.jpg"
-              alt="Street view of the Aina Property Ventures rental property in Honolulu, Hawaii"
-              class="h-full w-full object-cover"
-            />
-
-            <!-- Dark gradient overlay so the text is readable -->
-            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-slate-950/10 to-transparent"></div>
-
-            <!-- Image Caption -->
-            <div class="absolute bottom-0 left-0 right-0 p-6 text-white">
-              <p class="text-sm text-teal-200 font-semibold mb-1">
-                Aina Property Ventures
-              </p>
-
-              <h2 class="text-2xl font-bold">
-                Honolulu Rental Property
-              </h2>
-
-              <p class="text-sm text-slate-200 mt-1">
-                Long-term housing managed with care and professionalism.
-              </p>
-            </div>
-          </div>
+    <!-- Stat Strip -->
+    <div class="relative border-t border-white/10 bg-ink-950/60 backdrop-blur">
+      <div class="max-w-7xl mx-auto px-6 py-6 grid grid-cols-2 md:grid-cols-4 gap-6 text-white">
+        <div>
+          <p class="text-2xl md:text-3xl font-bold">2</p>
+          <p class="text-sm text-stone-300">3-Bedroom Units</p>
         </div>
-
-        <!-- Floating Property Status Card -->
-        <div class="absolute -bottom-6 -left-6 bg-white rounded-2xl shadow-xl border border-stone-200 p-5 max-w-xs hidden md:block">
-          <p class="text-sm text-slate-500">Current Status</p>
-          <p class="text-xl font-bold text-slate-900">Occupied</p>
-          <p class="text-sm text-slate-600 mt-1">
-            Availability updates will be posted when openings become available.
-          </p>
+        <div>
+          <p class="text-2xl md:text-3xl font-bold">6</p>
+          <p class="text-sm text-stone-300">Rented Rooms</p>
+        </div>
+        <div>
+          <p class="text-2xl md:text-3xl font-bold">On-Site</p>
+          <p class="text-sm text-stone-300">Owner Managed</p>
+        </div>
+        <div>
+          <p class="text-2xl md:text-3xl font-bold">Honolulu</p>
+          <p class="text-sm text-stone-300">Kalihi Valley</p>
         </div>
       </div>
-
     </div>
   </section>
 
@@ -154,54 +163,58 @@
 
       <!-- Property Overview Text -->
       <div class="lg:col-span-1">
-        <p class="text-teal-700 font-semibold mb-3">Property Overview</p>
+        <p class="text-brand-700 font-semibold mb-3 tracking-wide uppercase text-sm">Property Overview</p>
 
         <h2 class="text-3xl md:text-4xl font-bold tracking-tight mb-5">
-          Clean, stable, long-term housing.
+          Two units. Six rooms. One well-kept home.
         </h2>
 
-        <p class="text-slate-700">
-          The property is managed with clear expectations, consistent communication,
-          and respect for the people who call it home.
+        <p class="text-stone-600">
+          The property is split into two three-bedroom units, with each room rented
+          individually and common areas shared between roommates. Owners live on-site,
+          so the property is managed with close attention and clear expectations.
         </p>
       </div>
 
       <!-- Property Overview Cards -->
       <div class="lg:col-span-2 grid md:grid-cols-3 gap-5">
 
-        <div class="bg-white rounded-3xl p-6 border border-stone-200 shadow-sm">
-          <div class="h-12 w-12 rounded-2xl bg-teal-100 text-teal-800 flex items-center justify-center font-bold mb-5">
+        <div class="bg-white rounded-2xl p-6 border border-stone-200 shadow-sm">
+          <div class="h-12 w-12 rounded-xl bg-brand-50 text-brand-700 flex items-center justify-center font-bold mb-5">
             01
           </div>
 
-          <h3 class="text-xl font-bold mb-3">Long-Term Focus</h3>
+          <h3 class="text-xl font-bold mb-3">Unit Configuration</h3>
 
-          <p class="text-slate-600">
-            Built around stable rental housing and respectful tenant relationships.
+          <p class="text-stone-600">
+            Two separate three-bedroom units, six rooms total, each currently occupied
+            by a long-term tenant.
           </p>
         </div>
 
-        <div class="bg-white rounded-3xl p-6 border border-stone-200 shadow-sm">
-          <div class="h-12 w-12 rounded-2xl bg-cyan-100 text-cyan-800 flex items-center justify-center font-bold mb-5">
+        <div class="bg-white rounded-2xl p-6 border border-stone-200 shadow-sm">
+          <div class="h-12 w-12 rounded-xl bg-brand-50 text-brand-700 flex items-center justify-center font-bold mb-5">
             02
           </div>
 
-          <h3 class="text-xl font-bold mb-3">Organized Support</h3>
+          <h3 class="text-xl font-bold mb-3">Owner-Occupied</h3>
 
-          <p class="text-slate-600">
-            Tenants have access to property guidance, house rules, and support information.
+          <p class="text-stone-600">
+            The owners live on the property, which means faster response times and
+            hands-on upkeep.
           </p>
         </div>
 
-        <div class="bg-white rounded-3xl p-6 border border-stone-200 shadow-sm">
-          <div class="h-12 w-12 rounded-2xl bg-amber-100 text-amber-800 flex items-center justify-center font-bold mb-5">
+        <div class="bg-white rounded-2xl p-6 border border-stone-200 shadow-sm">
+          <div class="h-12 w-12 rounded-xl bg-brand-50 text-brand-700 flex items-center justify-center font-bold mb-5">
             03
           </div>
 
-          <h3 class="text-xl font-bold mb-3">Avail Managed</h3>
+          <h3 class="text-xl font-bold mb-3">Shared Common Areas</h3>
 
-          <p class="text-slate-600">
-            Official rental account actions are handled through Avail.
+          <p class="text-stone-600">
+            Each unit shares a kitchen, living area, and laundry &mdash; kept clean through
+            simple, respectful house rules.
           </p>
         </div>
 
@@ -209,70 +222,175 @@
     </div>
   </section>
 
-  <!-- Property Photos Section -->
-  <section class="bg-white border-y border-stone-200">
+  <!-- Amenities Section -->
+  <section id="amenities" class="bg-white border-y border-stone-200">
     <div class="max-w-7xl mx-auto px-6 py-20">
 
-      <div class="max-w-3xl mb-10">
-        <p class="text-teal-700 font-semibold mb-3">Property Photos</p>
-
+      <div class="max-w-2xl mb-12">
+        <p class="text-brand-700 font-semibold mb-3 tracking-wide uppercase text-sm">Amenities</p>
         <h2 class="text-3xl md:text-4xl font-bold tracking-tight mb-5">
-          A simple look at the property.
+          Everything a long-term tenant needs.
         </h2>
-
-        <p class="text-slate-700">
-          Additional property photos will be added here as they become available.
+        <p class="text-stone-600">
+          Practical amenities that support stable, long-term living.
         </p>
       </div>
 
-      <div class="grid md:grid-cols-4 gap-5">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
 
-        <!-- Large Gallery Image Using StreetView.jpg -->
-        <div class="md:col-span-2 md:row-span-2 h-80 md:h-full min-h-[405px] rounded-3xl shadow-sm relative overflow-hidden">
-          <img
-            src="images/StreetView.jpg"
-            alt="Exterior street view of the rental property"
-            class="h-full w-full object-cover"
-          />
-
-          <div class="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent"></div>
-
-          <div class="absolute bottom-0 left-0 right-0 p-5 text-white">
-            <h3 class="font-bold text-xl">Exterior Street View</h3>
-            <p class="text-sm text-slate-200">Honolulu rental property</p>
+        <div class="rounded-2xl border border-stone-200 p-6">
+          <div class="h-11 w-11 rounded-xl bg-ink-950 text-white flex items-center justify-center mb-5">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 15a3 3 0 100-6 3 3 0 000 6z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 4h16v16H4V4z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 4v0M16 4v0" />
+            </svg>
           </div>
+          <h3 class="font-bold mb-2">Washer &amp; Dryer</h3>
+          <p class="text-sm text-stone-600">On-site laundry available for all tenants.</p>
         </div>
 
-        <!-- Future Photo Placeholders -->
-        <div class="h-48 rounded-3xl bg-gradient-to-br from-stone-200 to-stone-100 shadow-sm relative overflow-hidden">
-          <div class="absolute bottom-0 left-0 right-0 p-5 bg-gradient-to-t from-slate-950/60 to-transparent text-white">
-            <h3 class="font-bold">Common Area</h3>
-            <p class="text-sm text-slate-200">Photo coming soon</p>
+        <div class="rounded-2xl border border-stone-200 p-6">
+          <div class="h-11 w-11 rounded-xl bg-ink-950 text-white flex items-center justify-center mb-5">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 11l1.5-4.5A2 2 0 018.4 5h7.2a2 2 0 011.9 1.5L19 11" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 11h16v5a1 1 0 01-1 1h-1a1 1 0 01-1-1v-1H7v1a1 1 0 01-1 1H5a1 1 0 01-1-1v-5z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6.5 14.5h0M17.5 14.5h0" />
+            </svg>
           </div>
+          <h3 class="font-bold mb-2">Street Parking</h3>
+          <p class="text-sm text-stone-600">Convenient street parking near the property.</p>
         </div>
 
-        <div class="h-48 rounded-3xl bg-gradient-to-br from-cyan-200 to-teal-100 shadow-sm relative overflow-hidden">
-          <div class="absolute bottom-0 left-0 right-0 p-5 bg-gradient-to-t from-slate-950/60 to-transparent text-white">
-            <h3 class="font-bold">Outdoor Space</h3>
-            <p class="text-sm text-slate-200">Photo coming soon</p>
+        <div class="rounded-2xl border border-stone-200 p-6">
+          <div class="h-11 w-11 rounded-xl bg-ink-950 text-white flex items-center justify-center mb-5">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 12l9-9 9 9" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 10v10h14V10" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 20v-6h6v6" />
+            </svg>
           </div>
+          <h3 class="font-bold mb-2">Shared Common Areas</h3>
+          <p class="text-sm text-stone-600">Kitchen and living space shared within each unit.</p>
         </div>
 
-        <div class="h-48 rounded-3xl bg-gradient-to-br from-amber-100 to-stone-200 shadow-sm relative overflow-hidden">
-          <div class="absolute bottom-0 left-0 right-0 p-5 bg-gradient-to-t from-slate-950/60 to-transparent text-white">
-            <h3 class="font-bold">Room Example</h3>
-            <p class="text-sm text-slate-200">Photo coming soon</p>
+        <div class="rounded-2xl border border-stone-200 p-6">
+          <div class="h-11 w-11 rounded-xl bg-ink-950 text-white flex items-center justify-center mb-5">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3M16 7V3M4 11h16" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 5h14a1 1 0 011 1v13a1 1 0 01-1 1H5a1 1 0 01-1-1V6a1 1 0 011-1z" />
+            </svg>
           </div>
-        </div>
-
-        <div class="h-48 rounded-3xl bg-gradient-to-br from-sky-200 to-cyan-100 shadow-sm relative overflow-hidden">
-          <div class="absolute bottom-0 left-0 right-0 p-5 bg-gradient-to-t from-slate-950/60 to-transparent text-white">
-            <h3 class="font-bold">Neighborhood</h3>
-            <p class="text-sm text-slate-200">Photo coming soon</p>
-          </div>
+          <h3 class="font-bold mb-2">Long-Term Leases</h3>
+          <p class="text-sm text-stone-600">Built for stable, long-term housing arrangements.</p>
         </div>
 
       </div>
+    </div>
+  </section>
+
+  <!-- Property Photos Section -->
+  <section class="max-w-7xl mx-auto px-6 py-20">
+
+    <div class="max-w-2xl mb-10">
+      <p class="text-brand-700 font-semibold mb-3 tracking-wide uppercase text-sm">Property Photos</p>
+
+      <h2 class="text-3xl md:text-4xl font-bold tracking-tight mb-5">
+        A simple look at the property.
+      </h2>
+
+      <p class="text-stone-600">
+        Additional property photos will be added here as they become available.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-4 gap-5">
+
+      <!-- Large Gallery Image Using StreetView.jpg -->
+      <div class="md:col-span-2 md:row-span-2 h-80 md:h-full min-h-[405px] rounded-2xl shadow-sm relative overflow-hidden">
+        <img
+          src="images/StreetView.jpg"
+          alt="Exterior street view of the rental property"
+          class="h-full w-full object-cover"
+        />
+
+        <div class="absolute inset-0 bg-gradient-to-t from-ink-950/70 via-transparent to-transparent"></div>
+
+        <div class="absolute bottom-0 left-0 right-0 p-5 text-white">
+          <h3 class="font-bold text-xl">Exterior Street View</h3>
+          <p class="text-sm text-stone-200">Kalihi Valley, Honolulu</p>
+        </div>
+      </div>
+
+      <!-- Future Photo Placeholders -->
+      <div class="h-48 rounded-2xl bg-ink-900 shadow-sm relative overflow-hidden">
+        <div class="absolute bottom-0 left-0 right-0 p-5 bg-gradient-to-t from-black/60 to-transparent text-white">
+          <h3 class="font-bold">Common Kitchen</h3>
+          <p class="text-sm text-stone-300">Photo coming soon</p>
+        </div>
+      </div>
+
+      <div class="h-48 rounded-2xl bg-ink-900 shadow-sm relative overflow-hidden">
+        <div class="absolute bottom-0 left-0 right-0 p-5 bg-gradient-to-t from-black/60 to-transparent text-white">
+          <h3 class="font-bold">Shared Living Room</h3>
+          <p class="text-sm text-stone-300">Photo coming soon</p>
+        </div>
+      </div>
+
+      <div class="h-48 rounded-2xl bg-ink-900 shadow-sm relative overflow-hidden">
+        <div class="absolute bottom-0 left-0 right-0 p-5 bg-gradient-to-t from-black/60 to-transparent text-white">
+          <h3 class="font-bold">Bedroom Example</h3>
+          <p class="text-sm text-stone-300">Photo coming soon</p>
+        </div>
+      </div>
+
+      <div class="h-48 rounded-2xl bg-ink-900 shadow-sm relative overflow-hidden">
+        <div class="absolute bottom-0 left-0 right-0 p-5 bg-gradient-to-t from-black/60 to-transparent text-white">
+          <h3 class="font-bold">Neighborhood</h3>
+          <p class="text-sm text-stone-300">Photo coming soon</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Location Section -->
+  <section id="location" class="bg-white border-y border-stone-200">
+    <div class="max-w-7xl mx-auto px-6 py-20 grid lg:grid-cols-2 gap-12 items-center">
+
+      <div>
+        <p class="text-brand-700 font-semibold mb-3 tracking-wide uppercase text-sm">Location</p>
+
+        <h2 class="text-3xl md:text-4xl font-bold tracking-tight mb-5">
+          Kalihi Valley, Honolulu.
+        </h2>
+
+        <p class="text-stone-700 mb-4">
+          The property sits in Kalihi Valley, an established residential neighborhood in
+          urban Honolulu with convenient access toward downtown Honolulu and the H-1 corridor.
+        </p>
+
+        <p class="text-stone-700 mb-6">
+          Exact distances, nearby schools, and neighborhood detail will be added here &mdash;
+          this section will be updated with more specifics soon.
+        </p>
+
+        <div class="rounded-2xl bg-stone-50 border border-stone-200 p-5">
+          <p class="text-sm text-stone-500 font-semibold">Address</p>
+          <p class="text-lg font-bold">2269 Pooleka Street, Honolulu, Hawaii</p>
+        </div>
+      </div>
+
+      <div class="rounded-2xl overflow-hidden border border-stone-200 shadow-sm h-80 lg:h-96">
+        <iframe
+          title="Map showing 2269 Pooleka Street, Honolulu, Hawaii"
+          src="https://www.google.com/maps?q=2269+Pooleka+St,+Honolulu,+HI&output=embed"
+          class="h-full w-full"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
+
     </div>
   </section>
 
@@ -281,48 +399,49 @@
     <div class="grid lg:grid-cols-2 gap-12 items-center">
 
       <div>
-        <p class="text-teal-700 font-semibold mb-3">About Aina Property Ventures</p>
+        <p class="text-brand-700 font-semibold mb-3 tracking-wide uppercase text-sm">About Aina Property Ventures</p>
 
         <h2 class="text-3xl md:text-4xl font-bold tracking-tight mb-6">
           Local property care with a professional standard.
         </h2>
 
-        <p class="text-slate-700 text-lg mb-5">
+        <p class="text-stone-700 text-lg mb-5">
           Aina Property Ventures LLC was created to support long-term rental housing
           with a clear, organized, and tenant-focused approach.
         </p>
 
-        <p class="text-slate-700">
-          The goal is simple: provide tenants with reliable information, clear
-          expectations, and easy access to the right support channels.
+        <p class="text-stone-700">
+          Because the owners live on-site, the property is looked after directly &mdash;
+          tenants get reliable information, clear expectations, and easy access to the
+          right support channels.
         </p>
       </div>
 
-      <div class="bg-slate-900 text-white rounded-3xl p-8 shadow-xl">
-        <p class="text-teal-300 font-semibold mb-3">Our Approach</p>
+      <div class="bg-ink-950 text-white rounded-2xl p-8 shadow-xl">
+        <p class="text-brand-300 font-semibold mb-3">Our Approach</p>
 
         <h3 class="text-2xl font-bold mb-6">
           Professional, responsive, and respectful.
         </h3>
 
         <div class="space-y-4">
-          <div class="bg-white/10 rounded-2xl p-4 border border-white/10">
+          <div class="bg-white/10 rounded-xl p-4 border border-white/10">
             <h4 class="font-bold">Clear Information</h4>
-            <p class="text-slate-300 text-sm">
+            <p class="text-stone-300 text-sm">
               Tenants know where to go and what to do.
             </p>
           </div>
 
-          <div class="bg-white/10 rounded-2xl p-4 border border-white/10">
-            <h4 class="font-bold">Local Support</h4>
-            <p class="text-slate-300 text-sm">
+          <div class="bg-white/10 rounded-xl p-4 border border-white/10">
+            <h4 class="font-bold">Local, On-Site Support</h4>
+            <p class="text-stone-300 text-sm">
               Property guidance designed around everyday tenant needs.
             </p>
           </div>
 
-          <div class="bg-white/10 rounded-2xl p-4 border border-white/10">
+          <div class="bg-white/10 rounded-xl p-4 border border-white/10">
             <h4 class="font-bold">Official Records in Avail</h4>
-            <p class="text-slate-300 text-sm">
+            <p class="text-stone-300 text-sm">
               Rent, lease, and account actions remain in the official platform.
             </p>
           </div>
@@ -335,34 +454,35 @@
   <!-- Availability Section -->
   <section id="availability" class="bg-stone-100 border-y border-stone-200">
     <div class="max-w-7xl mx-auto px-6 py-20">
-      <div class="bg-white rounded-3xl border border-stone-200 shadow-sm p-8 md:p-12 grid lg:grid-cols-2 gap-10 items-center">
+      <div class="bg-white rounded-2xl border border-stone-200 shadow-sm p-8 md:p-12 grid lg:grid-cols-2 gap-10 items-center">
 
         <div>
-          <p class="text-teal-700 font-semibold mb-3">Current Availability</p>
+          <p class="text-brand-700 font-semibold mb-3 tracking-wide uppercase text-sm">Current Availability</p>
 
           <h2 class="text-3xl md:text-4xl font-bold tracking-tight mb-5">
-            The property is currently occupied.
+            All six rooms are currently rented.
           </h2>
 
-          <p class="text-slate-700">
-            Future availability and property updates will be posted on this site
-            when openings become available.
+          <p class="text-stone-700">
+            Future openings and property updates will be posted on this site.
+            If you'd like to be notified when a room becomes available, reach out
+            through the contact section below.
           </p>
         </div>
 
         <div class="grid sm:grid-cols-2 gap-4">
-          <div class="rounded-2xl bg-teal-50 border border-teal-100 p-5">
-            <p class="text-sm text-teal-700 font-semibold">Status</p>
-            <p class="text-2xl font-bold">Occupied</p>
+          <div class="rounded-xl bg-brand-50 border border-brand-100 p-5">
+            <p class="text-sm text-brand-700 font-semibold">Status</p>
+            <p class="text-2xl font-bold">Fully Occupied</p>
           </div>
 
-          <div class="rounded-2xl bg-cyan-50 border border-cyan-100 p-5">
-            <p class="text-sm text-cyan-700 font-semibold">Location</p>
+          <div class="rounded-xl bg-stone-100 border border-stone-200 p-5">
+            <p class="text-sm text-stone-600 font-semibold">Location</p>
             <p class="text-2xl font-bold">Honolulu</p>
           </div>
 
-          <div class="rounded-2xl bg-amber-50 border border-amber-100 p-5 sm:col-span-2">
-            <p class="text-sm text-amber-700 font-semibold">Tenant Account Actions</p>
+          <div class="rounded-xl bg-sand-400/10 border border-sand-500/30 p-5 sm:col-span-2">
+            <p class="text-sm text-sand-500 font-semibold">Tenant Account Actions</p>
             <p class="text-lg font-bold">Handled through Avail</p>
           </div>
         </div>
@@ -373,32 +493,32 @@
 
   <!-- Tenant Support Call to Action -->
   <section class="max-w-7xl mx-auto px-6 py-20">
-    <div class="rounded-[2rem] bg-gradient-to-br from-slate-950 to-slate-800 text-white p-8 md:p-12 grid lg:grid-cols-2 gap-10 items-center shadow-xl">
+    <div class="rounded-[2rem] bg-ink-950 text-white p-8 md:p-12 grid lg:grid-cols-2 gap-10 items-center shadow-xl">
 
       <div>
-        <p class="text-teal-300 font-semibold mb-3">Current Tenants</p>
+        <p class="text-brand-300 font-semibold mb-3">Current Tenants</p>
 
         <h2 class="text-3xl md:text-4xl font-bold tracking-tight mb-5">
           Need support information?
         </h2>
 
-        <p class="text-slate-300">
+        <p class="text-stone-300">
           Visit the Tenant Support page for house rules, emergency contact
           information, general property guidance, and instructions for using Avail.
         </p>
       </div>
 
-      <div class="bg-white text-slate-900 rounded-3xl p-6 shadow-lg">
+      <div class="bg-white text-ink-900 rounded-2xl p-6 shadow-lg">
         <h3 class="text-xl font-bold mb-3">Tenant Support Center</h3>
 
-        <p class="text-slate-600 mb-5">
+        <p class="text-stone-600 mb-5">
           Find quick reference information without needing a username or password.
         </p>
 
         <div class="flex flex-col sm:flex-row gap-3">
           <a
             href="support.html"
-            class="bg-teal-700 text-white px-5 py-3 rounded-xl font-semibold text-center hover:bg-teal-800"
+            class="bg-ink-950 text-white px-5 py-3 rounded-lg font-semibold text-center hover:bg-brand-700"
           >
             View Tenant Support
           </a>
@@ -407,7 +527,7 @@
             href="https://www.avail.co/"
             target="_blank"
             rel="noopener noreferrer"
-            class="bg-white border border-stone-300 text-slate-900 px-5 py-3 rounded-xl font-semibold text-center hover:border-teal-700"
+            class="bg-white border border-stone-300 text-ink-900 px-5 py-3 rounded-lg font-semibold text-center hover:border-brand-700"
           >
             Open Avail
           </a>
@@ -418,40 +538,47 @@
   </section>
 
   <!-- Contact Section -->
-  <section id="contact" class="bg-slate-950 text-white">
+  <section id="contact" class="bg-ink-950 text-white">
     <div class="max-w-7xl mx-auto px-6 py-20 grid lg:grid-cols-2 gap-12">
 
       <div>
-        <p class="text-teal-300 font-semibold mb-3">Contact</p>
+        <p class="text-brand-300 font-semibold mb-3">Contact</p>
 
         <h2 class="text-3xl md:text-4xl font-bold tracking-tight mb-6">
           Questions about the property?
         </h2>
 
-        <p class="text-slate-300">
-          General contact information will be listed here. Current tenants should
+        <p class="text-stone-300">
+          General contact information is listed here. Current tenants should
           use Avail for official account actions and the Tenant Support page for
           property guidance.
         </p>
       </div>
 
-      <div class="bg-white text-slate-900 rounded-3xl p-6 shadow-xl">
+      <div class="bg-white text-ink-900 rounded-2xl p-6 shadow-xl">
         <h3 class="text-xl font-bold mb-4">Aina Property Ventures LLC</h3>
 
-        <div class="space-y-4 text-slate-700">
+        <div class="space-y-4 text-stone-700">
           <div class="flex justify-between gap-4 border-b border-stone-200 pb-3">
             <span class="font-semibold">Location</span>
             <span>Honolulu, Hawaii</span>
           </div>
 
           <div class="flex justify-between gap-4 border-b border-stone-200 pb-3">
+            <span class="font-semibold">Address</span>
+            <span>2269 Pooleka Street</span>
+          </div>
+
+          <div class="flex justify-between gap-4 border-b border-stone-200 pb-3">
             <span class="font-semibold">Email</span>
-            <span>Coming soon</span>
+            <a href="mailto:apv-contact@ainapropertyventures.com" class="text-brand-700 font-semibold hover:text-brand-900">
+              apv-contact@ainapropertyventures.com
+            </a>
           </div>
 
           <div class="flex justify-between gap-4">
             <span class="font-semibold">Phone</span>
-            <span>Coming soon</span>
+            <span class="text-stone-500">Coming soon</span>
           </div>
         </div>
       </div>
@@ -460,8 +587,8 @@
   </section>
 
   <!-- Footer -->
-  <footer class="bg-slate-950 text-slate-400 text-center py-8 border-t border-slate-800">
-    <p>&copy; 2026 Aina Property Ventures LLC. All rights reserved.</p>
+  <footer class="bg-ink-950 text-stone-400 text-center py-8 border-t border-white/10">
+    <p>&copy; <span id="footer-year">2026</span> Aina Property Ventures LLC. All rights reserved.</p>
   </footer>
 
   <!-- JavaScript -->
